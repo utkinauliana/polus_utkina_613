@@ -1,0 +1,14 @@
+*.o
+*.exe
+*.out
+*.err
+*.rank*.csv
+*.aux
+*.log
+*.toc
+zadanie_4/mpi_cuda
+zadanie_4/sequential_timed
+zadanie_4/openmp_timed
+zadanie_4/mpi_timed
+zadanie_4/hybrid_timed
+zadanie_4/sequential_original_timed
